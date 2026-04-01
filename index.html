@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amudaryo 3-son texnikumi | Rasmiy Sayt</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --card-bg: #111111;
+            --accent: #ffc107; /* Oltin/Sariq */
+            --text: #ffffff;
+            --text-dim: #aaaaaa;
+            --transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+        /* --- Navigatsiya --- */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 25px 50px;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; background: rgba(10, 10, 10, 0.85); backdrop-filter: blur(15px);
+        }
+        .logo { font-weight: 900; font-size: 22px; letter-spacing: -1px; color: var(--accent); }
+        .nav-links a { color: white; text-decoration: none; margin-left: 30px; font-size: 14px; font-weight: 500; transition: 0.3s; opacity: 0.7; }
+        .nav-links a:hover { opacity: 1; color: var(--accent); }
+
+        /* --- Asosiy "Hero" Bo'limi (amutex.jpg bilan) --- */
+        .hero {
+            height: 100vh; width: 100%;
+            display: flex; align-items: center; justify-content: center;
+            position: relative; overflow: hidden;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+                        url('amutex.jpg'); /* Sizning rasmingiz nomi */
+            background-size: cover; background-position: center;
+        }
+        .hero-content { text-align: center; z-index: 10; max-width: 1000px; padding: 20px; }
+        .hero-content h1 { 
+            font-size: clamp(45px, 10vw, 110px); font-weight: 900; 
+            letter-spacing: -4px; line-height: 0.9; margin-bottom: 25px;
+            text-transform: uppercase; color: var(--white);
+        }
+        .hero-content p { font-size: 20px; margin-bottom: 45px; opacity: 0.8; max-width: 600px; margin-inline: auto; }
+
+        .btn-gold {
+            background: var(--accent); color: black; padding: 18px 45px;
+            text-decoration: none; font-weight: 800; border-radius: 4px;
+            transition: var(--transition); display: inline-block; letter-spacing: 1px;
+        }
+        .btn-gold:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(255, 193, 7, 0.4); }
+
+        /* --- Yo'nalishlar Bo'limi --- */
+        .section { padding: 120px 50px; max-width: 1300px; margin: auto; }
+        .section-title { font-size: 48px; font-weight: 900; margin-bottom: 60px; letter-spacing: -2px; }
+        .section-title span { color: var(--accent); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { 
+            background: var(--card-bg); padding: 50px; border-radius: 12px; 
+            transition: var(--transition); border: 1px solid #222;
+        }
+        .card:hover { border-color: var(--accent); transform: translateY(-10px); }
+        .card i { font-size: 40px; color: var(--accent); margin-bottom: 25px; }
+        .card h3 { font-size: 24px; margin-bottom: 15px; }
+        .card p { color: var(--text-dim); font-size: 16px; }
+
+        /* --- Statistika --- */
+        .stats-bar { 
+            background: var(--accent); color: black; padding: 60px 0; 
+            display: flex; justify-content: space-around; text-align: center;
+        }
+        .stat-item h2 { font-size: 50px; font-weight: 900; }
+        .stat-item p { font-weight: 700; text-transform: uppercase; font-size: 14px; }
+
+        /* --- Aloqa Bo'limi --- */
+        .contact { background: #000; border-top: 1px solid #222; }
+        .contact-flex { display: flex; flex-wrap: wrap; gap: 50px; justify-content: space-between; }
+        .contact-box { flex: 1; min-width: 300px; }
+        .contact-box h3 { font-size: 30px; margin-bottom: 20px; color: var(--accent); }
+        
+        .footer-bottom { 
+            text-align: center; padding: 40px; border-top: 1px solid #222; 
+            margin-top: 80px; color: #555; font-size: 13px; 
+        }
+
+        /* Mobil qurilmalar uchun */
+        @media (max-width: 768px) {
+            nav { padding: 20px; }
+            .nav-links { display: none; }
+            .hero-content h1 { letter-spacing: -2px; }
+            .section { padding: 80px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">A3T.</div>
+        <div class="nav-links">
+            <a href="#home">Asosiy</a>
+            <a href="#courses">Yo'nalishlar</a>
+            <a href="#contact">Aloqa</a>
+        </div>
+        <a href="https://t.me/Ixlos702" class="btn-gold" style="padding: 10px 25px; font-size: 12px;">QABUL 2026</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Kelajakni <br> <span style="color:var(--accent)">Biz bilan</span> quring.</h1>
+            <p>Amudaryo tumani 3-son texnikumi — zamonaviy ta'lim standarti va professional mutaxassislar maskani.</p>
+            <a href="#courses" class="btn-gold">BATAFSIL KO'RISH</a>
+        </div>
+    </section>
+
+    <div class="stats-bar">
+        <div class="stat-item"><h2>10+</h2><p>Tajriba yili</p></div>
+        <div class="stat-item"><h2>500+</h2><p>O'quvchilar</p></div>
+        <div class="stat-item"><h2>30+</h2><p>Mutaxassislar</p></div>
+    </div>
+
+    <section id="courses" class="section">
+        <h2 class="section-title">O'quv <span>Yo'nalishlari</span></h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-paw"></i>
+                <h3>Veterinariya</h3>
+                <p>Chorva hayvonlari salomatligi va zamonaviy meditsina asoslarini mukammal o'rganing.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Axborot Tizimlari</h3>
+                <p>Dasturlash, IT texnologiyalar va raqamli dunyo mutaxassisiga aylaning.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-calculator"></i>
+                <h3>Buxgalteriya</h3>
+                <p>Moliyaviy hisob-kitoblar va audit sohasida professional bilim egallang.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="contact-flex">
+            <div class="contact-box">
+                <h3>Biz bilan bog'laning.</h3>
+                <p style="color: var(--text-dim); margin-bottom: 30px;">Savollaringiz bo'lsa, mutaxassislarimiz javob berishga tayyor.</p>
+                <p><i class="fas fa-phone" style="color:var(--accent)"></i> +998 (xx) xxx-xx-xx</p>
+                <p><i class="fab fa-telegram" style="color:var(--accent)"></i> @Ixlos702</p>
+                <p><i class="fas fa-map-marker-alt" style="color:var(--accent)"></i> Amudaryo tumani</p>
+            </div>
+            <div class="contact-box" style="background: var(--card-bg); padding: 40px; border-radius: 12px;">
+                <h4 style="margin-bottom: 20px;">Xabar yuboring</h4>
+                <a href="https://t.me/Ixlos702" class="btn-gold" style="width: 100%; text-align: center;">TELEGRAMDAN YOZISH</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Amudaryo 3-son texnikumi. Developer: @Ixlos702</p>
+        </div>
+    </section>
+
+</body>
+</html>
